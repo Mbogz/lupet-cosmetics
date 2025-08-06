@@ -1,0 +1,3 @@
+node_modules/
+/frontend/lupet-client/build/
+/backend/tmp/
